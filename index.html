@@ -3,6 +3,7 @@
 :root{--carbon:#1A1A1A;--coral:#FF5A36;--beige:#F5EEE7;--gray:#6E685F;--pan:#EFE6DC;--warm:#F0E4D6;}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{height:100%}
+html{overflow:hidden}
 body{background:var(--carbon);color:var(--carbon);font-family:"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;display:flex;align-items:center;justify-content:center;padding:24px;position:relative;overflow:hidden}
 .topband{position:fixed;top:0;left:0;right:0;height:8px;background:var(--coral);z-index:5}
 .glow{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,54,.22) 0%,rgba(255,90,54,0) 70%);top:-320px;right:-280px;pointer-events:none}
@@ -80,7 +81,7 @@ button:hover svg{transform:translateX(3px)}
 <script>
 (function(){
   var ACCESS_HASH = "1ra15zv";
-  var DEST = "17_Academia_Ventas_Prisma.html";
+  var DEST = "menu.html";
   var STORE_KEY = "prisma_adn_auth";
 
   function hash(str){
